@@ -5,6 +5,8 @@ GourmetDash is a modern **food delivery website design** focused on delivering a
 This project is purely focused on **UI/UX design**, showcasing how a high-end food delivery platform should look and feel.
 
  🎨 Design Overview
+ <img width="753" height="514" alt="Screenshot 2026-04-24 111742" src="https://github.com/user-attachments/assets/fc714da1-e429-4cf0-adc2-ce8301cd949d" />
+
 
 GourmetDash follows a **"Royal Perspective" design system** that emphasizes depth, elegance, and usability.
 
